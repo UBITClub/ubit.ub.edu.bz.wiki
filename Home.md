@@ -36,10 +36,10 @@ This is a breakdown of what we have completed so far. Below can be considered as
 
 
 ### Propagation
-
+-  [ ] Run tests to check for gaps.
 
 ### Release
-
+- [ ] Release out to public and implement any features deemed necessary.
 
 ## Management
 
