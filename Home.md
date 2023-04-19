@@ -7,7 +7,7 @@ Here is what we have planned out so far:
 
 The main goal of our club website is to provide functionality to post and manage events. Our main goal is to provide a way to administratively send out events to mobile and desktop as a push notification and to provide a fluent user interface to both users and contributors.
 
-## Progress
+## Progress (Definition, Development, Beta, Release)
 This is a breakdown of what we have completed so far. Below can be considered as a "roadmap"
 
 ### Definition
@@ -35,7 +35,7 @@ This is a breakdown of what we have completed so far. Below can be considered as
 
 
 
-### Propagation
+### Beta
 -  [ ] Run tests to check for gaps.
 
 ### Release
